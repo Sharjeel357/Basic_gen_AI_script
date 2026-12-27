@@ -43,13 +43,13 @@ This repository is designed for students, beginners, and aspiring AI engineers w
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/your-repository.git
+git clone https://github.com/Sharjeel357/Basic_gen_AI_script.git
 ```
 
 ### Move into the Project Folder
 
 ```bash
-cd your-repository
+cd Basic_gen_AI_script
 ```
 
 ### Create a Virtual Environment
@@ -161,9 +161,9 @@ Your support helps more beginners discover this repository and motivates me to c
 
 ## Connect With Me
 
-**GitHub:** https://github.com/your-username
+**GitHub:** https://github.com/Sharjeel357
 
-**LinkedIn:** https://linkedin.com/in/your-profile
+**LinkedIn:** https://www.linkedin.com/in/sharjeel-hashmi-9113120abc
 
 ---
 
